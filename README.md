@@ -21,7 +21,7 @@ A website for a Japanese ramen restaurant, with a menu, table reservations and u
     <li><a href="#about">About The Project</a></li>
     <li><a href="#built-with">Built With</a></li>
     <li><a href="#getting-started">Getting Started</a></li>
-    <li><a href="#team">Team</a></li>
+    <li><a href="#contributors">Contributors</a></li>
     <li><a href="#copyright">Copyright</a></li>
   </ol>
 </details>
@@ -75,7 +75,7 @@ Koi Ramen is a student project: a website for a ramen restaurant where visitors 
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-## Team
+## Contributors
 
 | Name | Role |
 | --- | --- |
