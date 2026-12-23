@@ -69,8 +69,8 @@ Koi Ramen is a student project: a website for a ramen restaurant where visitors 
    composer install
    ```
 3. Create a MySQL database named `koi_db`, then create the two tables from [`queries.txt`](queries.txt). Remove the `//` comment lines before running it.
-4. Check the database settings in `.env`.
-5. Put your own Mailtrap username and password in `book-function.php` and `contact-function.php`.
+4. Copy `.env.example` to `.env` and check the database settings.
+5. Add your own Mailtrap username and password to `.env` as `MAIL_USERNAME` and `MAIL_PASSWORD`.
 6. Start Apache and MySQL, then open `http://localhost/koi-ramen`.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>

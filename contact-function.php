@@ -1,6 +1,7 @@
 <?php
 
 require 'vendor/autoload.php';
+Dotenv\Dotenv::createImmutable(__DIR__)->load();
 
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\SMTP;
@@ -21,8 +22,8 @@ try {
     $mail->Host       = 'sandbox.smtp.mailtrap.io';                 
     $mail->SMTPAuth   = true;     
     $mail->Port       = 2525;                                     
-    $mail->Username   = '51dddd894ba129';                  
-    $mail->Password   = '079e90ee46fde0';                            
+    $mail->Username   = $_ENV['MAIL_USERNAME'];                  
+    $mail->Password   = $_ENV['MAIL_PASSWORD'];                            
 
     $mail->setFrom($email, $name);
     $mail->addAddress('KoiRamen@ramen.net', 'Koi Ramen');
