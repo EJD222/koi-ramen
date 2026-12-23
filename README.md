@@ -1,15 +1,95 @@
+<a id="readme-top"></a>
+
+<div align="center">
+
 # Koi Ramen 🍜
 
-Introducing Koi Ramen! A place that will make your taste buds dance and fill you with joy and flavor. Prepare to embark on a delightful culinary adventure that will leave you craving for more. At Koi Ramen, food should not only satisfy your hunger but also give you an amazing experience that will make you feel the sensation of flavors that originated from Japan. 
+A website for a Japanese ramen restaurant, with a menu, table reservations and user accounts.
 
-Our menu is a playful flavor of traditional Japanese ingredients, carefully crafted to surprise and delight your senses. From the captivating aroma of simmering broth to the sizzle of perfectly seared toppings, every visit to Koi Ramen is an immersive experience that transports you to the heart of Japan. 
+</div>
 
-Koi Ramen is a haven for incredible food, sure, but it's also a call to explore new flavors and become enmeshed in the vibrant tapestry of Japanese culture. It cordially welcomes you with open arms, whether you're a dedicated ramen connoisseur or a daring food explorer eager to explore new culinary frontiers.
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Composer](https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white)
 
-But Koi Ramen is more than just a destination for incredible food—it's a place where you can embark on a sensory journey and embrace the rich tapestry of Japanese culture. Whether you're a seasoned ramen enthusiast or an adventurous food lover eager to explore new culinary horizons, Koi Ramen warmly welcomes you with open arms.
+<details>
+  <summary>Table of Contents</summary>
+  <ol>
+    <li><a href="#about">About The Project</a></li>
+    <li><a href="#built-with">Built With</a></li>
+    <li><a href="#getting-started">Getting Started</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="#copyright">Copyright</a></li>
+  </ol>
+</details>
 
-Moreover, in today's fast-paced world, we understand the importance of convenience without compromising on quality. That's why we have designed a seamless booking system, allowing you to reserve your table and secure your place at Koi Ramen. Through our user-friendly online platform, you can effortlessly peruse our menu, select your preferred date and time, and let us handle the rest. It's a stress-free way to ensure a memorable dining experience at our restaurant.
+## About
 
-Step into the inviting ambiance of Koi Ramen now, where the lively energy and captivating aromas create an atmosphere unlike any other! Our knowledgeable and friendly staff are dedicated to guiding you through our menu, assisting you in discovering new and exciting flavors that will leave a lasting impression..
+Koi Ramen is a student project: a website for a ramen restaurant where visitors can browse the menu and reserve a table online.
 
-Join us at Koi Ramen, where we invite you to surrender to the artistry and passion behind authentic Japanese cuisine. Indulge in our mouthwatering ramen bowls, savor our rich and savory broths, and allow the symphony of flavors to transport you to a realm of culinary bliss. Whether you're seeking a quick and convenient meal or an extraordinary dining experience, Koi Ramen is dedicated to surpassing your expectations and providing you with an unforgettable taste of Japan.
+- Home, menu and about pages
+- Sign up and log in
+- Table reservations, saved to the database and sent by email
+- Contact form that sends an email
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+## Built With
+
+| Layer | Technology |
+| --- | --- |
+| Back end | PHP (PDO) |
+| Database | MySQL |
+| Front end | HTML, CSS, JavaScript |
+| Email | PHPMailer with Mailtrap |
+| Configuration | vlucas/phpdotenv |
+| Dependencies | Composer |
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+## Getting Started
+
+### Prerequisites
+
+- [XAMPP](https://www.apachefriends.org/) (Apache, PHP and MySQL)
+- [Composer](https://getcomposer.org/)
+- A [Mailtrap](https://mailtrap.io/) account, for the email features
+
+### Setup
+
+1. Clone the repository into `xampp/htdocs`.
+   ```sh
+   git clone https://github.com/EJD222/koi-ramen.git
+   ```
+2. Install the dependencies.
+   ```sh
+   composer install
+   ```
+3. Create a MySQL database named `koi_db`, then create the two tables from [`queries.txt`](queries.txt). Remove the `//` comment lines before running it.
+4. Check the database settings in `.env`.
+5. Put your own Mailtrap username and password in `book-function.php` and `contact-function.php`.
+6. Start Apache and MySQL, then open `http://localhost/koi-ramen`.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+## Team
+
+| Name | Role |
+| --- | --- |
+| Elmalia Jane S. Diaz ([@EJD222](https://github.com/EJD222)) | Full-Stack Developer |
+| Joshua Benneth P. Daguio ([@JoshDaguio](https://github.com/JoshDaguio)) | Full-Stack Developer |
+| Lhizel Tabual ([@lhzltbl](https://github.com/lhzltbl)) | Front-End Developer |
+| Paulo Bondoc ([@paulowinter](https://github.com/paulowinter)) | Front-End Developer |
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+## Copyright
+
+Copyright © 2023 Elmalia Jane S. Diaz, Joshua Benneth P. Daguio, Lhizel Tabual and Paulo Bondoc. All rights reserved.
+
+This is a student project and Koi Ramen is not a real business. Fonts, libraries and any third-party images belong to their respective owners.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
